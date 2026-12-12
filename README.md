@@ -4,7 +4,7 @@ An interactive Streamlit app that trains text-classification models on labeled m
 
 ## Live app
 
-**Try it here:** [Open the deployed Streamlit app]
+**Try it here:** [[Open the deployed Streamlit app](https://sentiment-emotion-classifier-9weysmis48u8w6nendve9x.streamlit.app/)]
 
 
 ## Features

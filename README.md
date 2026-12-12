@@ -1,4 +1,4 @@
-# Emotion Classifier
+# Sentiment-Emotion-Classifier
 
 An interactive Streamlit app that trains text-classification models on labeled messages, compares their accuracy, and predicts the emotion of text you enter.
 
